@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmarker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styleCSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="styleCSS/style.css" />
+  </head>
+
+  <body class="bg-fec260">
+    <main>
+      <section class="bage">
+        <div id="bookmarker" class="d-flex justify-content-center m-auto py-5">
+          <h1 class="fm-pacifico fs-50px p-0">Bookmarker</h1>
+        </div>
+        <div id="form" class="w-50 m-auto">
+          <div
+            class="address m-auto fs-4 d-flex gap-2 justify-content-center align-items-baseline"
+          >
+            <i class="fa-solid fa-bookmark"></i>
+            <p>Bookmark your favorite sites</p>
+            <i class="fa-solid fa-bookmark"></i>
+          </div>
+
+          <div class="input-group mb-3">
+            <span
+              class="input-group-text d-flex gap-2"
+              id="inputGroup-sizing-default"
+              ><i class="fa-solid fa-book-bookmark"></i> Site Name</span
+            >
+            <input
+              id="SiteName"
+              type="text"
+              class="form-control"
+              aria-label="Sizing example input"
+              aria-describedby="inputGroup-sizing-default"
+            />
+          </div>
+          <div class="input-group mb-3">
+            <span
+              class="input-group-text d-flex gap-3"
+              id="inputGroup-sizing-default"
+              ><i class="fa-solid fa-link"></i>
+              Site URL
+            </span>
+            <input
+              id="SiteURL"
+              type="url"
+              class="form-control"
+              aria-label="Sizing example input"
+              aria-describedby="inputGroup-sizing-default"
+            />
+          </div>
+          <button id="Submit">Submit</button>
+        </div>
+      </section>
+
+      <section id="result" class="py-5 d-flex justify-content-center">
+        <table>
+          <thead>
+            <tr class="bg-body text-black">
+              <th class="p-3">index</th>
+              <th>Website Name</th>
+              <th>Visit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+
+          <tbody id="tbody">
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <script src="scriptCode/bootstrap.min.js"></script>
+    <script src="scriptCode/main.js"></script>
+  </body>
+</html>
