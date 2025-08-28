@@ -22,6 +22,7 @@ body::selection {
   background-image: url(../image/carl-wang-lsxADNRNmc8-unsplash.jpg);
   height: 100vh;
   background-size: cover;
+  
 }
 h1 {
   text-shadow: 2px 2px 4px #ffffff;
@@ -75,7 +76,7 @@ h1 {
       background: rgba(32, 29, 29, 0.1);
 }
 #result{
-  background-image: url(../image/photo-1718599072561-07423038f9c7.avif);
+  background-image: url(../image/WhatsApp\ Image\ 2025-08-28\ at\ 22.19.01_7129d263.jpg);
   background-size: cover;
   height: 700px;
 }
